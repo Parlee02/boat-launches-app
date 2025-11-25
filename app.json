@@ -1,15 +1,24 @@
 {
   "expo": {
-    "name": "boat-launches-app",
+    "name": "LaunchNB",
     "slug": "boat-launches-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
-    "scheme": "boatlaunchesapp",
+    "icon": "./assets/assets/icon.png",
+    "scheme": "launchnb",
+    "splash": {
+      "image": "./assets/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFFFFF"
+    },
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "ca.parlee.launchnb",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -43,6 +52,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "904b3657-f9af-4297-8e61-ce7d855a83e0"
+      }
+    },
+    "owner": "parlee"
   }
 }
