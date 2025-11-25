@@ -37,6 +37,7 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+app/package.json
 
 # generated native folders
 /ios
